@@ -1,0 +1,7 @@
+# Nunca publicar a chave
+.env
+
+# Arquivos gerados
+.venv/
+__pycache__/
+.pytest_cache/
